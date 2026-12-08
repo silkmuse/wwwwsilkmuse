@@ -1134,7 +1134,7 @@ footer {
 
 /* Hero uses the supplied studio photograph stored in this project. */
 .hero-image {
-  background-image: url("/wsilkmuse/assets/images/silkmuse-hero.png");
+  background-image: url("assets/images/silkmuse-hero.png");
   background-position: center center;
   background-size: cover;
   animation: heroZoom 22s ease-in-out infinite alternate;
@@ -1475,7 +1475,7 @@ footer {
 /* SILKMUSE GITHUB PAGES IMAGE FIX — 8 DEC 2026
    Explicit image paths and reliable image/text stacking. */
 .hero-image {
-  background-image: url("/wsilkmuse/assets/images/silkmuse-hero.png") !important;
+  background-image: url("assets/images/silkmuse-hero.png") !important;
   background-position: center center;
   background-size: cover;
 }
